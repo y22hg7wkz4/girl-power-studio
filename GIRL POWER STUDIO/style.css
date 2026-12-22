@@ -65,9 +65,7 @@ p {
     color: var(--muted);
 }
 
-/* ==================================================
-   HEADER
-================================================== */
+/* HEADER */
 
 header {
     position: sticky;
@@ -113,9 +111,7 @@ nav a:hover {
     color: var(--pink);
 }
 
-/* ==================================================
-   HOME - HERO
-================================================== */
+/* HOME */
 
 #home {
     min-height: 690px;
@@ -175,9 +171,7 @@ nav a:hover {
     z-index: 1;
 }
 
-/* ==================================================
-   BUTTONS
-================================================== */
+/* BUTTONS */
 
 .main-button,
 button {
@@ -204,9 +198,7 @@ button:hover {
     box-shadow: 0 12px 30px rgba(217,154,174,0.2);
 }
 
-/* ==================================================
-   SECTION HEADINGS
-================================================== */
+/* HEADINGS */
 
 section h2::after {
     content: "";
@@ -217,9 +209,7 @@ section h2::after {
     background: linear-gradient(90deg, var(--pink), var(--gold));
 }
 
-/* ==================================================
-   ABOUT
-================================================== */
+/* ABOUT */
 
 #about {
     background: var(--dark);
@@ -258,9 +248,7 @@ section h2::after {
     transform: translateY(-5px);
 }
 
-/* ==================================================
-   CLASSES / TRAINING
-================================================== */
+/* CLASSES */
 
 #classes {
     background: var(--black);
@@ -299,9 +287,7 @@ section h2::after {
     box-shadow: 0 15px 35px rgba(116,27,56,0.2);
 }
 
-/* ==================================================
-   SERVICES
-================================================== */
+/* SERVICES */
 
 #services {
     background: #211019;
@@ -337,9 +323,7 @@ section h2::after {
     transform: translateY(-5px);
 }
 
-/* ==================================================
-   PRICING
-================================================== */
+/* PRICING */
 
 #pricing {
     background:
@@ -393,9 +377,7 @@ section h2::after {
     margin: 25px 0;
 }
 
-/* ==================================================
-   GALLERY
-================================================== */
+/* GALLERY */
 
 #gallery {
     background: var(--dark);
@@ -414,6 +396,9 @@ section h2::after {
 }
 
 .gallery-grid img {
+    display: block;
+    visibility: visible;
+    opacity: 1;
     width: 100%;
     height: 370px;
     object-fit: cover;
@@ -427,9 +412,7 @@ section h2::after {
     box-shadow: 0 15px 40px rgba(0,0,0,0.4);
 }
 
-/* ==================================================
-   REVIEWS
-================================================== */
+/* REVIEWS */
 
 #reviews {
     background: var(--black);
@@ -468,9 +451,7 @@ section h2::after {
     font-size: 21px;
 }
 
-/* ==================================================
-   CONTACT
-================================================== */
+/* CONTACT */
 
 #contact {
     background:
@@ -519,9 +500,7 @@ section h2::after {
     align-self: flex-start;
 }
 
-/* ==================================================
-   FOOTER
-================================================== */
+/* FOOTER */
 
 footer {
     background: #080507;
@@ -535,12 +514,9 @@ footer p {
     letter-spacing: 1px;
 }
 
-/* ==================================================
-   RESPONSIVE - TABLETS
-================================================== */
+/* TABLETS */
 
 @media (max-width: 950px) {
-
     header {
         flex-direction: column;
         gap: 18px;
@@ -566,12 +542,9 @@ footer p {
     }
 }
 
-/* ==================================================
-   RESPONSIVE - PHONES
-================================================== */
+/* PHONES */
 
 @media (max-width: 700px) {
-
     header {
         padding: 18px 5%;
     }
@@ -632,9 +605,12 @@ footer p {
         width: 100%;
     }
 }
+
+/* ANIMATIONS */
+
 .reveal {
-    opacity: 0;
-    transform: translateY(30px);
+    opacity: 1;
+    transform: translateY(0);
     transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
@@ -642,4 +618,3 @@ footer p {
     opacity: 1;
     transform: translateY(0);
 }
-
