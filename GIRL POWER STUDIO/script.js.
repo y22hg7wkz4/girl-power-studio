@@ -1,0 +1,42 @@
+
+document.addEventListener("DOMContentLoaded", () => {
+    // Animacja pojawiania się sekcji podczas przewijania
+    const elements = document.querySelectorAll(
+        "section, .pricing-card, .service-card, .class-card, .review-card"
+    );
+
+    elements.forEach((element) => {
+        element.classList.add("reveal");
+    });
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        },
+        { threshold: 0.12 }
+    );
+
+    elements.forEach((element) => observer.observe(element));
+
+    // Obsługa formularza kontaktowego
+    const form = document.querySelector("form");
+
+    if (form) {
+        form.addEventListener("submit", (event) => {
+            event.preventDefault();
+
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+
+            alert("Dziękujemy za wiadomość! Skontaktujemy się z Tobą ❤️");
+            form.reset();
+        });
+    }
+});
